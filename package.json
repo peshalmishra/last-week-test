@@ -1,0 +1,27 @@
+{
+  "name": "student-crud-api",
+  "version": "1.0.0",
+  "description": "Simple Express CRUD API for managing students",
+  "main": "students.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node students.js",
+    "dev": "nodemon students.js"
+  },
+  "keywords": [
+    "express",
+    "node",
+    "crud",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.22.1",
+    "mongoose": "^9.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
